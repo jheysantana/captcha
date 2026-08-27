@@ -1,0 +1,78 @@
+body {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #000000;
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+.captcha {
+
+    width: 400px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: white;
+
+    border-radius: 10px;
+
+}
+
+
+#botaoAudio {
+
+    width: 100%;
+
+    padding: 20px;
+
+    margin: 15px 0;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+}
+
+
+#resposta {
+
+    width: 90%;
+
+    padding: 15px;
+
+    font-size: 16px;
+
+}
+
+
+#verificar {
+
+    margin-top: 15px;
+
+    padding: 12px 30px;
+
+    cursor: pointer;
+
+}
+
+
+.aviso {
+
+    color: rgb(247, 14, 14);
+
+    font-weight: bold;
+
+}

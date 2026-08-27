@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!--esse é o arquivo que contém o código HTML do captcha, ele é renderizado pelo Flask quando o usuário acessa a rota principal do aplicativo.-->
+
+<head>
+    <!-- texto principal -->
+    <meta charset="UTF-8">
+    <title>Não Sou um Robô</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"> <!-- link para o arquivo CSS -->
+</head>
+
+<!-- texto do corpo -->
+<body>
+
+    <div class="captcha">
+
+        <h2>Verificação Humana</h2>
+
+        <p>
+            Esse é um teste real para saber se você é humano ou não!
+        </p>
+
+
+        <!--essa parte é o botão que vai iniciar a verificação-->
+        <button id="verificar">
+            VERIFICAR
+        </button>
+
+
+        <!--essa parte é onde o video vai aparecer depois que clicar em verificar-->
+        <div id="videoContainer" style="display: none;">
+
+            <iframe
+                id="video"
+                width="315"
+                height="560"
+                src="https://www.youtube.com/embed/ahP-WHZiZ_4?enablejsapi=1"
+                title="Vídeo"
+                frameborder="0"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+
+        <!--essa parte fica escondida até o video terminar-->
+        <div id="quiz" style="display: none;">
+
+            <h3>Agora vamos ver se você prestou atenção!</h3>
+
+            <p>
+                o que o cantor estava falando?
+            </p>
+
+
+            <label>
+                <input type="radio" name="resposta" value="a">
+                Você esta falando de Fiona, sua maluca , quem ana não machuca
+            </label>
+
+            <br>
+
+            <label>
+                <input type="radio" name="resposta" value="b">
+                Você ta falando de que Ana, sua maluca , quem ana não machuca
+            </label>
+
+            <br>
+
+            <label>
+                <input type="radio" name="resposta" value="c">
+                Você ta falando que me ama, sua maluca , quem ama não machuca
+            </label>
+
+            <br>
+
+            <label>
+                <input type="radio" name="resposta" value="d">
+                Você ta falando de kiana , sua maluca , kiana não machuca
+            </label>
+
+            <br><br>
+
+            <button id="confirmar">
+                CONFIRMAR
+            </button>
+
+        </div>
+
+
+        <p id="mensagem"></p>
+
+    </div>
+
+
+    <!--essa parte faz a comunicação do HTML com o JavaScript-->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+    <!--essa parte permite que o JavaScript controle o video do YouTube-->
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+</html>
