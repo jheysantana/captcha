@@ -1,0 +1,55 @@
+[project]
+name = "CS-AutoFrag"
+version = "0.1.0"
+mode = "full_auto"
+platform = "windows"
+
+[paths]
+output_dir = "./exports"
+working_dir = "./tmp"
+project_root = "."
+
+default_demo_path = ""
+default_music_path = ""
+
+[video]
+resolution = "1080p"
+format = "mp4"
+frame_rate = 60
+color_space = "bt709"
+
+[export]
+encoder = "nvenc"
+crf = 18
+bitrate = "18M"
+use_game_audio = true
+use_music = true
+
+[matching]
+max_offset_ms = 300
+min_offset_ms = -150
+sync_priority = ["headshot", "multikill", "drop", "awp_noscope"]
+
+[style]
+preset = "phonk"
+brightness = 1.0
+contrast = 1.15
+saturation = 1.2
+vignette = 0.18
+
+[scoring]
+ace = 8.0
+four_kill = 5.5
+three_kill = 3.5
+clutch_base = 2.0
+clutch_per_enemy = 1.2
+headshot = 1.8
+awp_noscope = 2.5
+knife_zeus = 3.0
+wallbang_smoke_flashed = 1.2
+pistol_multiplier = 1.4
+decisive_multiplier = 1.3
+
+[logging]
+level = "INFO"
+show_progress = true

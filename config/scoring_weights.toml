@@ -1,0 +1,20 @@
+ace = 8.0
+four_kill = 5.5
+three_kill = 3.5
+clutch_base = 2.0
+clutch_per_enemy = 1.2
+headshot = 1.8
+awp_noscope = 2.5
+knife_zeus = 3.0
+wallbang_smoke_flashed = 1.2
+pistol_multiplier = 1.4
+decisive_multiplier = 1.3
+
+[bonuses]
+round_win = 1.0
+overtime = 1.3
+round_decisive = 1.3
+
+[penalties]
+late_match = 0.5
+low_activity = 0.8
