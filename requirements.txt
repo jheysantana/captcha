@@ -1,1 +1,45 @@
-Flask>=3.0,<4
+# Core stack
+customtkinter>=0.9.0
+numpy>=1.26.0
+pandas>=2.2.0
+pydantic>=2.7.0
+rich>=13.0.0
+tqdm>=4.9.0
+Pillow>=10.0.0
+loguru>=0.7.0
+python-dotenv>=1.0.0
+
+# Audio analysis
+librosa>=0.10.2
+soundfile>=0.12.1
+pydub>=0.25.1
+scipy>=1.11.0
+essentia>=2.1b5
+madmom>=0.16.1
+
+# Video processing
+opencv-python>=4.9.0
+imageio>=2.4.0
+imageio-ffmpeg>=0.4.9
+moviepy>=1.6.0
+ffmpeg-python>=0.2.0
+
+# Demo parsing
+awpy>=0.0.1
+# demoparser2 is typically installed via its own Rust build process; install separately if needed.
+
+# Computer vision / OCR (optional but planned)
+torch>=2.3.0
+torchvision>=0.18.0
+ultralytics>=8.2.0
+easyocr>=1.7.1
+
+# Packaging and diagnostics
+pyinstaller>=6.7.0
+nuitka>=2.1.0
+watchdog>=4.0.0
+
+# Utilities
+tomli>=2.0.1
+
+# NOTE: some packages are GPU-dependent and may require CUDA-compatible drivers or specific builds.
